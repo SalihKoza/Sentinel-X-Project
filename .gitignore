@@ -1,0 +1,78 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# IDE / editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+kaggle.txt
+
+# =========================
+# Dataset folders
+# =========================
+LEVIR-CD+/
+dataset/
+datasets/
+data/
+raw_data/
+processed_data/
+
+# =========================
+# Model weights / checkpoints
+# =========================
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+weights/
+weights_final/
+weights_new/
+weights_resnet/
+weights_resnet_final/
+
+# =========================
+# Experiment outputs
+# =========================
+runs/
+logs/
+outputs/
+checkpoints/
+model_basarilari/
+modellerin_testi/
+yeni_deney/
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
